@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "\.(html|pdf)$">
+    Allow from all
+</FilesMatch>
