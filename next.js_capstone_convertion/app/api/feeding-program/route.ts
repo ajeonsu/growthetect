@@ -423,7 +423,7 @@ export async function POST(request: NextRequest) {
     } else if (action === 'record_attendance') {
       const beneficiaryId = parseInt(body.get('beneficiary_id') as string);
       const attendanceDate = (body.get('attendance_date') as string) || new Date().toISOString().split('T')[0];
-      const present = body.get('present') === '1' || body.get('present') === true;
+      const present = body.get('present') === '1' || body.get('present') === 'true';
       const notes = (body.get('notes') as string)?.trim() || '';
 
       if (!beneficiaryId) {
