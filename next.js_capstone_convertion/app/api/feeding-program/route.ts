@@ -90,7 +90,7 @@ export async function GET(request: NextRequest) {
 
           const attendanceRate =
             totalAttendance && totalAttendance > 0
-              ? Math.round((daysPresent / totalAttendance) * 100 * 100) / 100
+              ? Math.round(((daysPresent ?? 0) / totalAttendance) * 100 * 100) / 100
               : 0;
 
           // Get latest BMI
