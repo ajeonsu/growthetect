@@ -399,7 +399,7 @@ export async function POST(request: NextRequest) {
         .from('feeding_program_beneficiaries')
         .delete()
         .eq('id', beneficiaryId)
-        .select('id', { count: 'exact', head: true });
+        .select('id');
 
       if (error) {
         console.error('Supabase delete error:', error);
