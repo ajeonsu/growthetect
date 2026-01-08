@@ -403,7 +403,7 @@ export async function DELETE(request: NextRequest) {
       .from('reports')
       .delete()
       .eq('id', reportId)
-      .select('id', { count: 'exact', head: true });
+      .select('id');
 
     if (error) {
       console.error('Supabase delete error:', error);
