@@ -127,7 +127,7 @@ export default function FeedingProgramPage() {
       const data = await response.json();
       if (data.success) {
         setBeneficiaries(data.beneficiaries || []);
-        const enrolledIds = new Set((data.beneficiaries || []).map((b: any) => b.student_id));
+        const enrolledIds = new Set<number>((data.beneficiaries || []).map((b: any) => b.student_id));
         setEnrolledStudentIds(enrolledIds);
       }
     } catch (error) {
